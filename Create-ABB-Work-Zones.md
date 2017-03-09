@@ -1,4 +1,5 @@
 # Create a permanent work zone
+Permanent work zones cannot be disable using RAPID code.
 
 1. Create POWER_ON Event
 
@@ -31,7 +32,7 @@
    ```
 
 # Create a temporary work zone
-
+  Temporary work zones can be disable and enabled using RAPID commands.
    * At the top of your module outside the program add the code below.
 
      ```fortran
