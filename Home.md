@@ -5,5 +5,10 @@ Run the [SwRI Profiler](https://github.com/swri-robotics/swri_profiler):
 roslaunch swri_profiler profiler.launch
 ```
 # Common Issues
-## QT Version
+## Qt Glyph Loading Segfault (Kinetic)
+
+Rviz on Kinetic is prone to a segmentation fault caused by internal functions in the Qt library. Our current work-around is to set the following environment variable:
+```
+  export QT_NO_FT_CACHE=1
+```
 ## pcl_ros
