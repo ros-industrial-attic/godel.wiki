@@ -1,3 +1,5 @@
+# Robot Configuration
+- [Workzones for the abb robot](https://github.com/ros-industrial-consortium/godel/wiki/Create-ABB-Work-Zones)
 # Developer Tools
 ## Process Profiling 
 Run the [SwRI Profiler](https://github.com/swri-robotics/swri_profiler):
