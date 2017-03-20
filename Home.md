@@ -22,3 +22,10 @@ to
 ```
 find_package(PCL 1.8 REQUIRED)
 ```
+# version `Qt_5' not found
+if you get the following error:
+```
+[ERROR] [1490018839.123457926]: PluginlibFactory: The plugin for class 'godel_plugins/RobotBlendingPanel' failed to load.  Error: Failed to load library /home/<user>/godel_ws/devel/lib//libgodel_plugins.so. Make sure that you are calling the PLUGINLIB_EXPORT_CLASS macro in the library code, and that names are consistent between this macro and your XML. Error string: Could not load library (Poco exception = /usr/lib/x86_64-linux-gnu/libQt5Gui.so.5: version `Qt_5' not found (required by /home/<user>/godel_ws/devel/lib//libgodel_plugins.so))
+``
+- make sure QT 5 is installed 
+- build with terminal and not the QT IDE
